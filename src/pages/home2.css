@@ -1,0 +1,270 @@
+:root {
+  --primary: #1f7ae0;
+  --primary2: #42b6ff;
+
+  --bg: #ffffff;
+  --bg-2: #f6fbff;
+
+  --text: #1c1c1c;
+  --gray: #777;
+  --border: #e7edf4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f6f9fc;
+}
+
+.productsPage{
+    width:100%;
+}
+
+/* ===========================
+        Banner
+=========================== */
+
+.banner{
+    width:100%;
+    height:260px;
+
+    background:
+    radial-gradient(circle at top left, rgba(46,210,165,.22), transparent 28%),
+    radial-gradient(circle at top right, rgba(75,168,255,.20), transparent 30%),
+    linear-gradient(135deg,var(--bg),var(--bg-2));
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:40px;
+}
+
+.bannerText{
+    text-align:center;
+}
+
+.bannerText h1{
+
+    font-size:55px;
+
+    color:#1358d5;
+
+    margin-bottom:10px;
+
+    font-weight:700;
+
+}
+
+.bannerText p{
+
+    color:#666;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+      Main Layout
+=========================== */
+
+.productsContainer{
+
+    width:90%;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:270px 1fr;
+
+    gap:35px;
+
+    padding-bottom:70px;
+
+}
+
+/* ===========================
+      Sidebar
+=========================== */
+
+.sidebar{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+/* ===========================
+       Search
+=========================== */
+
+.searchBox{
+
+    display:flex;
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+
+}
+
+.searchBox input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+.searchBox button{
+
+    width:55px;
+
+    border:none;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:#1f7ae0;
+
+}
+
+/* ===========================
+      Filter Box
+=========================== */
+
+.filterBox{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:15px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.05);
+
+}
+
+.filterBox h3{
+
+    font-size:22px;
+
+    margin-bottom:18px;
+
+    color:#222;
+
+}
+
+.radioItem{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:15px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    color:#555;
+
+}
+
+.radioItem:last-child{
+
+    margin-bottom:0;
+
+}
+
+.radioItem input{
+
+    width:18px;
+
+    height:18px;
+
+    accent-color:#1f7ae0;
+
+}
+
+/* ===========================
+      Right Content
+=========================== */
+
+.content{
+
+    width:100%;
+
+}
+
+.topBar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+.topBar h2{
+
+    font-size:28px;
+
+    color:#222;
+
+}
+
+.topBar select{
+
+    width:220px;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+    outline:none;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+      Products Grid
+=========================== */
+
+.productsGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
